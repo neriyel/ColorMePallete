@@ -1,0 +1,6 @@
+todo:
+- Remove automatic login when signing up. Just redirect user to login with new account
+- Add color scheme dictionary (colorguide page)
+- Shouldn't be passing the repository, should be a stateholder
+    - instead of primarily using userRepository, should be using userState BRUH
+- Add remove functionality to fav color schemes
